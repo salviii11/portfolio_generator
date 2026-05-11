@@ -1,0 +1,86 @@
+{
+  "name": "Alex Chen",
+  "tagline": "Full-Stack Developer & Open Source Enthusiast",
+  "about": "I'm a passionate developer with 5+ years of experience building web applications.\nI love clean code, elegant solutions, and continuous learning.",
+  "email": "alex@example.com",
+  "github": "alexchen",
+  "linkedin": "alex-chen",
+  "twitter": "alexcodes",
+  "website": "https://alexchen.dev",
+  "theme_color": "#6C63FF",
+  "font": "Syne",
+  "skills": [
+    {
+      "name": "Python",
+      "level": 92
+    },
+    {
+      "name": "React / Next.js",
+      "level": 85
+    },
+    {
+      "name": "TypeScript",
+      "level": 80
+    },
+    {
+      "name": "PostgreSQL",
+      "level": 75
+    },
+    {
+      "name": "Docker & DevOps",
+      "level": 70
+    },
+    {
+      "name": "FastAPI",
+      "level": 88
+    }
+  ],
+  "projects": [
+    {
+      "title": "CodeCollab",
+      "description": "Real-time collaborative code editor with syntax highlighting and video chat.",
+      "tech": [
+        "React",
+        "Node.js",
+        "WebSockets",
+        "Monaco Editor"
+      ],
+      "link": "https://codecollab.app",
+      "github": "https://github.com/alexchen/codecollab"
+    },
+    {
+      "title": "ML Dashboard",
+      "description": "Visualization platform for machine learning experiment tracking and model comparison.",
+      "tech": [
+        "Python",
+        "FastAPI",
+        "React",
+        "Plotly"
+      ],
+      "github": "https://github.com/alexchen/ml-dashboard",
+      "link": ""
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "TechCorp Inc.",
+      "duration": "2022 \u2013 Present",
+      "description": "Led backend architecture for a platform serving 500K+ daily active users."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "StartupXYZ",
+      "duration": "2020 \u2013 2022",
+      "description": "Built full-stack features and improved API performance by 40%."
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.S. Computer Science",
+      "school": "State University",
+      "year": "2016 \u2013 2020",
+      "description": "Graduated with honors. Focus on algorithms and distributed systems."
+    }
+  ]
+}
